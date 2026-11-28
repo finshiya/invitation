@@ -80,7 +80,7 @@ a { text-decoration: none; }
 .event-note { font-size: .7rem; color: #958777; margin: 14px 0 0; }
 .venue-section { background: #fff; }
 .venue-panel { background: var(--offwhite); box-shadow: 0 18px 50px rgba(74,57,36,.08); }
-.venue-image { min-height: 390px; background: #e5ded2 url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85") center / cover no-repeat; }
+.venue-image { min-height: 390px; background: #e5ded2 url("../images/city-palace-auditorium-beypore-kozhikode-auditoriums-uh0uajg9t1.avif") center / cover no-repeat; }
 .venue-details { text-align: center; padding: 55px 30px; }
 .venue-icon { color: var(--soft-gold); font-size: 1.7rem; margin-bottom: 14px; }
 .venue-details h3 { font: 500 clamp(2.2rem, 5vw, 3.3rem) var(--serif); margin: 5px 0 10px; }
@@ -129,7 +129,7 @@ a { text-decoration: none; }
 .couple-card::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(201,164,92,.18); pointer-events: none; }
 .couple-card:hover { transform: translateY(-5px); box-shadow: 0 18px 44px rgba(74,57,36,.09); }
 .couple-portrait-wrap {
-  width: clamp(180px, 46vw, 236px);
+  /* width: clamp(180px, 46vw, 236px); */
   aspect-ratio: 3 / 4;
   margin: 0 auto 22px;
   padding: 6px;
