@@ -45,7 +45,7 @@ a { text-decoration: none; }
 .navbar-toggler:focus { box-shadow: none; }
 .nav-link { color: var(--brown); font-size: .68rem; letter-spacing: .13em; text-transform: uppercase; padding: 12px 16px !important; }
 .nav-link:hover { color: var(--soft-gold); }
-.hero-section { min-height: min(780px, 88svh); position: relative; display: grid; place-items: center; color: white; background: #55473b url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85") center 45% / cover no-repeat; }
+.hero-section { min-height: min(780px, 88svh); position: relative; display: grid; place-items: center; color: white; background: #55473b url("../images/download.jpg") center 45% / cover no-repeat; }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24,20,17,.58), rgba(24,20,17,.28), rgba(24,20,17,.58)); }
 .hero-content { position: relative; z-index: 1; padding-top: 70px; padding-bottom: 70px; }
 .light-eyebrow { color: #e8d2a8; }
@@ -106,7 +106,7 @@ a { text-decoration: none; }
   .cover-couple { font-size: 1.28rem; }
   .cover-date { font-size: .63rem; }
   .section-space { padding: 72px 0; }
-  .hero-section { min-height: 82svh; background-position: 54% center; }
+  .hero-section { min-height: 100vh; background-position: 54% center; }
   .hero-names { font-size: clamp(3.5rem, 16vw, 5rem); }
   .countdown-unit { min-height: 78px; }
   .venue-image { min-height: 260px; }
