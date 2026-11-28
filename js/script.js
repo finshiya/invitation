@@ -115,6 +115,17 @@
       return;
     }
 
+    if (window.AOS) {
+      window.AOS.init({
+        once: true,
+        offset: 80,
+        duration: 900,
+        easing: "ease-out-cubic",
+        disable: () => reducedMotion
+      });
+      window.setTimeout(() => window.AOS.refresh(), 500);
+    }
+
     const revealObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
